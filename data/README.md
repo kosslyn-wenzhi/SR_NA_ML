@@ -1,0 +1,1 @@
+The participant-level and supporting analysis data are distributed separately from this public code repository. Obtain the companion data package from the authors and copy its contents into this directory before running the scripts.
